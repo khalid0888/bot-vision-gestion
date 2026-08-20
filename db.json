@@ -1,0 +1,251 @@
+{
+  "config": {
+    "PREFIX": "+",
+    "CANAL_JEFATURA": "1435349769596833946",
+    "CANAL_AVISOS": "1486092642042384404",
+    "CANAL_ASCENSOS": "1409535696854847528",
+    "CATEGORIA_AFOROS": "1483610707722240093",
+    "DIAS_ALERTA": 3,
+    "MAX_AVISOS_PARA_ASCENSO": 1
+  },
+  "activity": {},
+  "warnings": {},
+  "inactivity": {},
+  "aforos": {
+    "448156427203248129": {
+      "channelId": "1539995041978646648",
+      "rankEmoji": "🧡",
+      "rankName": "Jefatura Vision"
+    },
+    "767828039283245066": {
+      "channelId": "1539995044847689758",
+      "rankEmoji": "🧡",
+      "rankName": "Jefatura Vision"
+    },
+    "888062741091324015": {
+      "channelId": "1539995047850942576",
+      "rankEmoji": "🧡",
+      "rankName": "Jefatura Vision"
+    },
+    "1442572186694062175": {
+      "channelId": "1539995051826876508",
+      "rankEmoji": "🧡",
+      "rankName": "Jefatura Vision"
+    },
+    "1261352903172690004": {
+      "channelId": "1539995054985191546",
+      "rankEmoji": "🧡",
+      "rankName": "Jefatura Vision"
+    },
+    "739285585658773584": {
+      "channelId": "1539995057783054397",
+      "rankEmoji": "🧡",
+      "rankName": "Jefatura Vision"
+    },
+    "1328427790760149104": {
+      "channelId": "1539995061700534332",
+      "rankEmoji": "🧡",
+      "rankName": "Jefatura Vision"
+    },
+    "707685527599710310": {
+      "channelId": "1539995065118621767",
+      "rankEmoji": "🧡",
+      "rankName": "Jefatura Vision"
+    },
+    "804795536829186079": {
+      "channelId": "1539995068314947685",
+      "rankEmoji": "🧡",
+      "rankName": "Jefatura Vision"
+    },
+    "1387195651707895870": {
+      "channelId": "1539995071133261876",
+      "rankEmoji": "🌸",
+      "rankName": "Comandante"
+    },
+    "1175830006644097077": {
+      "channelId": "1539995073763221726",
+      "rankEmoji": "🌸",
+      "rankName": "Comandante"
+    },
+    "1140607790231068673": {
+      "channelId": "1539995076539846788",
+      "rankEmoji": "🌸",
+      "rankName": "Comandante"
+    },
+    "1270475135677366326": {
+      "channelId": "1539995079702487123",
+      "rankEmoji": "🌸",
+      "rankName": "Comandante"
+    },
+    "1450847481113083915": {
+      "channelId": "1539995082365866099",
+      "rankEmoji": "🎀",
+      "rankName": "Super Nenas"
+    },
+    "917514522879733801": {
+      "channelId": "1539995085653934150",
+      "rankEmoji": "❤️",
+      "rankName": "Visionario"
+    },
+    "1465837255741673586": {
+      "channelId": "1539995088095019099",
+      "rankEmoji": "❤️",
+      "rankName": "Visionario"
+    },
+    "1104057252534567022": {
+      "channelId": "1539995091588874321",
+      "rankEmoji": "❤️",
+      "rankName": "Visionario"
+    },
+    "1218200372653461525": {
+      "channelId": "1539995094055395360",
+      "rankEmoji": "❤️",
+      "rankName": "Visionario"
+    },
+    "1398777358022082590": {
+      "channelId": "1539995097993580584",
+      "rankEmoji": "❤️",
+      "rankName": "Visionario"
+    },
+    "1158857382105976882": {
+      "channelId": "1539995100434796699",
+      "rankEmoji": "❤️",
+      "rankName": "Visionario"
+    },
+    "796362506926293012": {
+      "channelId": "1539995104205344859",
+      "rankEmoji": "❤️",
+      "rankName": "Visionario"
+    },
+    "1083726903199940649": {
+      "channelId": "1539995107061923900",
+      "rankEmoji": "❤️",
+      "rankName": "Visionario"
+    },
+    "1481194857644036156": {
+      "channelId": "1539995110383681557",
+      "rankEmoji": "❤️",
+      "rankName": "Visionario"
+    },
+    "434455890758860822": {
+      "channelId": "1539995113298726975",
+      "rankEmoji": "❤️",
+      "rankName": "Visionario"
+    },
+    "1519066984975831218": {
+      "channelId": "1539995116507500575",
+      "rankEmoji": "🩵",
+      "rankName": "Vision.Text"
+    },
+    "1291323926059814949": {
+      "channelId": "1539995120319864904",
+      "rankEmoji": "🩵",
+      "rankName": "Vision.Text"
+    },
+    "1494392207195504752": {
+      "channelId": "1539995122798960791",
+      "rankEmoji": "🩵",
+      "rankName": "Vision.Text"
+    },
+    "1138258386241212478": {
+      "channelId": "1539995125814399038",
+      "rankEmoji": "🩵",
+      "rankName": "Vision.Text"
+    },
+    "685147554190458948": {
+      "channelId": "1539995128767316079",
+      "rankEmoji": "🩵",
+      "rankName": "Vision.Text"
+    },
+    "1219008018096853134": {
+      "channelId": "1539995131321786439",
+      "rankEmoji": "🩵",
+      "rankName": "Vision.Text"
+    },
+    "1447182480565338122": {
+      "channelId": "1539995134496735383",
+      "rankEmoji": "🩵",
+      "rankName": "Vision.Text"
+    },
+    "720743322934837400": {
+      "channelId": "1539995137122504704",
+      "rankEmoji": "🩵",
+      "rankName": "Vision.Text"
+    },
+    "1191788248918401105": {
+      "channelId": "1539995139995344897",
+      "rankEmoji": "🩵",
+      "rankName": "Vision.Text"
+    },
+    "1056392311627587644": {
+      "channelId": "1539995142277308556",
+      "rankEmoji": "🩵",
+      "rankName": "Vision.Text"
+    },
+    "1195481909829046362": {
+      "channelId": "1539995145032835152",
+      "rankEmoji": "🩵",
+      "rankName": "Vision.Text"
+    },
+    "802094107153399818": {
+      "channelId": "1539995148325490708",
+      "rankEmoji": "🩵",
+      "rankName": "Vision.Text"
+    },
+    "1089555678223405139": {
+      "channelId": "1539995151211036722",
+      "rankEmoji": "🩵",
+      "rankName": "Vision.Text"
+    },
+    "1421995641323651183": {
+      "channelId": "1539995154159632474",
+      "rankEmoji": "🩵",
+      "rankName": "Vision.Text"
+    },
+    "1278739060575174762": {
+      "channelId": "1539995156671893515",
+      "rankEmoji": "🩵",
+      "rankName": "Vision.Text"
+    },
+    "668194620529967108": {
+      "channelId": "1539995159423619091",
+      "rankEmoji": "🩵",
+      "rankName": "Vision.Text"
+    },
+    "844680763051606056": {
+      "channelId": "1539995162032209982",
+      "rankEmoji": "🩵",
+      "rankName": "Vision.Text"
+    },
+    "772866057559867412": {
+      "channelId": "1539995164783808582",
+      "rankEmoji": "🩵",
+      "rankName": "Vision.Text"
+    },
+    "847223120606658611": {
+      "channelId": "1539995169108135956",
+      "rankEmoji": "🩵",
+      "rankName": "Vision.Text"
+    },
+    "1021005639591403592": {
+      "channelId": "1539995173696704594",
+      "rankEmoji": "🩵",
+      "rankName": "Vision.Text"
+    },
+    "1015991931395911680": {
+      "channelId": "1539995176670331022",
+      "rankEmoji": "🩵",
+      "rankName": "Vision.Text"
+    }
+  },
+  "pendingPromotions": [],
+  "auditLog": [
+    {
+      "action": "Aforos recreados",
+      "details": "45 aforos creados por rangos",
+      "userId": "707685527599710310",
+      "username": "trankiboyy_",
+      "timestamp": "2026-08-20T13:47:18.740Z"
+    }
+  ]
+}

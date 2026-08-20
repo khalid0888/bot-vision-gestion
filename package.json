@@ -1,0 +1,14 @@
+{
+  "name": "bot-vision-gestion",
+  "version": "1.0.0",
+  "description": "Bot de gestión Cartel Vision - Asistencia, Aforos, Ascensos",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5",
+    "node-cron": "^3.0.3"
+  }
+}
